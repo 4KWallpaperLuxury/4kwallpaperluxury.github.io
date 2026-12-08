@@ -2,6 +2,7 @@
 google.com, pub-4577373414302064, DIRECT, f08c47fec0942fa0
 
 #Liftoff Vugnle
+liftoff.ai,[yourLiftoffPublisherAccountID],DIRECT,c107d686becd2d77
 vungle.com,6b0b6baa19724f55b8bf2aaa,DIRECT,c107d686becd2d77
 liftoff.ai,6b0b6baa19724f55b8bf2aaa,DIRECT,c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
